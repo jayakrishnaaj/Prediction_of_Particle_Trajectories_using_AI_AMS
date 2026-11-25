@@ -1,0 +1,12 @@
+Effect of particle count on GNS prediction accuracy
+==============================================================================
+
+ Particles |  Frames |   Plain RMSE |    EnKF RMSE |  R2 (plain) |  EnKF gain
+------------------------------------------------------------------------------
+      3000 |     154 | 2.101998e-02 | 1.983135e-02 |    0.305736 |      5.65%
+      4000 |     144 | 1.299686e-02 | 1.235743e-02 |    0.728951 |      4.92%
+------------------------------------------------------------------------------
+
+Reading this: 'Plain RMSE' is the trained model's own rollout error
+(no EnKF correction) -- this is the direct measure of how particle
+count affects prediction quality, holding everything else fixed.
